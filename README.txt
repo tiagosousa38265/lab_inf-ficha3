@@ -1,4 +1,4 @@
-Guia de comandos – Lab_Inf LESI - Professor Nuno Lopes
+Guia de comandos – Lab_Inf LESI 2026/2027 - Professor Nuno Lopes
 
 Tiago José Lima de Sousa
 Isabella Gutierrez de Oliveira
