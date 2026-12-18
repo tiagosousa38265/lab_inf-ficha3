@@ -1,0 +1,5 @@
+Linha de comandos (Bash)
+
+pwd: Mostrar a diretoria atual.
+cd <diretoria>: Mudar de diretoria.
+ls: Listar conteúdo.
