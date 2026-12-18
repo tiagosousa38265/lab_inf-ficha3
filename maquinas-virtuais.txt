@@ -1,0 +1,5 @@
+Comandos de Máquinas Virtuais
+
+sudo apt update
+sudo apt upgrade
+uname -r
