@@ -1,4 +1,4 @@
-Guia de comandos – Lab_Inf LESI
+Guia de comandos – Lab_Inf LESI 2026/2027
 
 Tiago José Lima de Sousa
 Isabella Gutierrez de Oliveira
