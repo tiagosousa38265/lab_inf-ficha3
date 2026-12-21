@@ -1,0 +1,3 @@
+git log --oneline --graph --decorate
+git stash push -m "wip"
+git cherry-pick <hash>
