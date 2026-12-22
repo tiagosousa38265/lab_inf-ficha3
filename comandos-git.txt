@@ -1,0 +1,8 @@
+git log --oneline --graph --decorate
+git stash push -m "wip"
+git cherry-pick <hash>
+git branch
+git push
+git pull 
+git commit -m <mensagem>
+git switch <branch>
