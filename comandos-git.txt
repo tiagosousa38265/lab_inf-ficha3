@@ -1,4 +1,4 @@
-git pull
-git push
 git branch
-
+git push
+git pull 
+git commit
