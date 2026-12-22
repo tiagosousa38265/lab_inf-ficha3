@@ -1,3 +1,5 @@
 git branch
-git commit -m <mensagem>
 git push
+git pull 
+git commit
+git commit -m <mensagem>
